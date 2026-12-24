@@ -2,7 +2,7 @@
 
 **A premium jigsaw experience. Find your moment.**
 
-VENUS Puzzles is an original, offline-first puzzle product for Web, Windows desktop, and Android. It pairs a calm editorial interface with original bundled landscape artwork and a drag-and-snap jigsaw engine.
+VENUS Puzzles is an original, offline-capable puzzle product for Web, Windows desktop, and Android. It pairs a calm editorial interface with original bundled landscape artwork and a drag-and-snap jigsaw engine. The web build caches its app shell and starter art after the first successful visit; no online account is required for local play.
 
 ## Quick start on Windows
 
@@ -17,7 +17,7 @@ Terminal alternative: `npm install`, `npm run dev`, `npm test`, `npm run build`.
 
 | Platform | Technology | Commands |
 |---|---|---|
-| Web | Vite + React + TypeScript | `npm run build` |
+| Web | Vite + React + TypeScript + service worker | `npm run build` |
 | Windows | Electron | `desktop.cmd`; package with `desktop-build.cmd` |
 | Android | Capacitor | `android.cmd` then build in Android Studio |
 
@@ -38,13 +38,14 @@ Android builds require Android Studio and an installed Android SDK. Windows pack
 - `src/game/geometry.ts` — complementary edge patterns and vector piece paths.
 - `src/style.css` — responsive visual system.
 - `public/art/` — original bundled vector landscapes for offline play.
+- `public/sw.js` — app-shell and asset caching.
 - `docs/PRODUCT.md` — product scope and roadmap.
 - `electron.cjs`, `capacitor.config.ts` — desktop and Android shells.
 - `*.cmd` — Windows-friendly setup and build entry points.
 
 ## Quality
 
-Run `npm test` and `npm run build` before shipping. Current tests cover edge generation, shared-edge complementarity, path closure, and snap thresholds. The current implementation is a playable foundation, not a claim that every planned feature or signed store-ready installer is complete. See [docs/PRODUCT.md](docs/PRODUCT.md) for the roadmap and remaining release work.
+Run `npm test` and `npm run build` before shipping. Current tests cover edge generation, shared-edge complementarity, path closure, and snap thresholds. This is a playable foundation, not a claim that every planned feature or signed store-ready installer is complete. See [docs/PRODUCT.md](docs/PRODUCT.md) for the roadmap and remaining release work.
 
 ## Brand and assets
 

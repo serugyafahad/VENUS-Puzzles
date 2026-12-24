@@ -25,6 +25,7 @@ For adults who enjoy visual discovery, mindful breaks, travel photography, art, 
 - User image import.
 - Local completion count and best-time statistic.
 - Responsive layout and bundled original artwork.
+- App-shell caching for repeat offline web visits.
 - Windows Electron shell and Android Capacitor configuration.
 
 ## Next milestones
@@ -46,7 +47,7 @@ For adults who enjoy visual discovery, mindful breaks, travel photography, art, 
 
 - Signed Windows installer and update channel.
 - Android release build, app icon/splash, back-button handling, device QA.
-- Web deployment, offline caching/service worker, install metadata, privacy and support pages.
+- Web deployment, install metadata, privacy and support pages.
 
 ### 1.0 — Commercial readiness
 
@@ -61,10 +62,10 @@ For adults who enjoy visual discovery, mindful breaks, travel photography, art, 
 - Shared boundaries always have complementary geometry.
 - A completed piece cannot be dragged again.
 - App remains usable at phone, tablet, and desktop widths.
-- Bundled starter puzzles work without network access.
+- Bundled starter puzzles work without network access after initial web install/cache or inside native packages.
 - Build and tests pass on a clean install.
 - Platform packages are smoke-tested on target operating systems before release.
 
 ## Honest scope note
 
-This first implementation is a playable foundation, not a claim that every planned feature or signed store-ready installer is complete. Platform shells are configured, while release signing, Android SDK builds, offline web caching, advanced piece grouping/rotation, and broader device QA remain follow-up work.
+This first implementation is a playable foundation, not a claim that every planned feature or signed store-ready installer is complete. Platform shells are configured, while release signing, Android SDK builds, advanced piece grouping/rotation, and broader device QA remain follow-up work.
