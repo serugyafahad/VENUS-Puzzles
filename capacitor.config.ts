@@ -1,0 +1,1 @@
+import type{CapacitorConfig}from'@capacitor/cli';const config:CapacitorConfig={appId:'com.venus.puzzles',appName:'VENUS Puzzles',webDir:'dist',bundledWebRuntime:false};export default config;
