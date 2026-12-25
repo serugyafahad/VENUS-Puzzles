@@ -16,17 +16,24 @@ jobs:
     name: Build Windows installer
     runs-on: windows-latest
     timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: ../../src
     steps:
-      - name: Check out source
+      - name: Check out source into a Windows-safe path
         uses: actions/checkout@v4
+        with:
+          # The repository name ends in a period, which Windows cannot use
+          # as a normal directory name. Check out under D:\a\src instead.
+          path: ../../src
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install project dependencies
-        run: npm install
+        run: npm install --no-audit --no-fund
 
       - name: Run tests
         run: npm test
@@ -38,10 +45,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: venus-puzzles-windows
-          path: |
-            release/*.exe
-            release/*.blockmap
-            release/latest.yml
+          path: ../../src/release/*.exe
           if-no-files-found: error
           retention-days: 14
 
